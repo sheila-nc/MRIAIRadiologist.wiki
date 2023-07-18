@@ -17,5 +17,7 @@
 2) Get intercept and slope values which are stored inside the DICOM header of DICOM images
 3) What are ER, PR, and HER2?
 4) Normalization
+
     4.1) Convert DICOM to NIFTI files
+
     4.2) Apply normalization z-scores
