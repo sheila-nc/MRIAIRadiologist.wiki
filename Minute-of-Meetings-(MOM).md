@@ -7,3 +7,15 @@
 3) Visualize DICOM slice by using Matplotlib.
 4) Look at the clinical data and identify the possible target (ER, PR and HER2, recurrence, Patient (Pathology) Complete Response (pCR).
 5) Identify number of samples and number of patients
+
+2023-07-17
+=========
+
+1) Visualize MRI DICOM pixel values cross patients
+    1.1) Largest value
+    1.2) Smallest value
+2) Get intercept and slope values which are stored inside the DICOM header of DICOM images
+3) What are ER, PR, and HER2?
+4) Normalization
+    4.1) Convert DICOM to NIFTI files
+    4.2) Apply normalization z-scores
