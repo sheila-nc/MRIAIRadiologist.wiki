@@ -1,12 +1,12 @@
 2023-07-17
 =========
 
-1) Investigate the dataset by using 3D slicer
+1) Investigate the dataset by using the 3D slicer
 2) Using PyDICOm and SimpleITK to go through some patient samples.
-3) Usng PyDICOM and SampleITK to read DICOM Header and DICOM Series.
-3) Visualize DICOM slice by using Matplotlib.
+3) Using PyDICOM and SampleITK to read DICOM Header and DICOM Series.
+3) Visualize the DICOM slice by using Matplotlib.
 4) Look at the clinical data and identify the possible target (ER, PR and HER2, recurrence, Patient (Pathology) Complete Response (pCR).
-5) Identify number of samples and number of patients
+5) Identify the number of samples and number of patients
 
 2023-07-17
 =========
@@ -21,3 +21,7 @@
     4.1) Convert DICOM to NIFTI files
 
     4.2) Apply normalization z-scores
+
+5) Identify the number of positive and negative samples
+
+6) Identify the interval of slices that contains the breast organ
