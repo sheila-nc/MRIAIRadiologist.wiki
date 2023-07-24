@@ -22,6 +22,10 @@
 
     4.2) Apply normalization z-scores
 
-5) Identify the number of positive and negative samples
+5) Identify the number of positive and negative samples:
+    * ER:    686 positive | 236 negative
+    * PR:    598 positive | 324 negative
+    * HER2:  163 positive | 759 negative
+
 
 6) Identify the interval of slices that contains the breast organ
